@@ -14,11 +14,15 @@
     "start": "cds-serve"
   },
   "private": true,
-  "cds": {
+   "cds": {
     "requires": {
-      "[production]": {
-        "auth": "xsuaa"
+      "db": {
+        "kind": "sqlite",
+        "credentials": {
+          "url": "db/expense.tracker.sqlite"
+        }
       },
+      "schema_evolution": "auto",
       "connectivity": true,
       "destinations": true,
       "html5-repo": true
