@@ -1,0 +1,6 @@
+ID,name,description,isActive,createdAt,createdBy,modifiedAt,modifiedBy
+aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa,Cash,Cash Payment,true,2026-01-01T00:00:00Z,system,2026-01-01T00:00:00Z,system
+bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb,UPI,Unified Payments Interface,true,2026-01-01T00:00:00Z,system,2026-01-01T00:00:00Z,system
+cccccccc-cccc-cccc-cccc-cccccccccccc,Credit Card,Credit Card Payment,true,2026-01-01T00:00:00Z,system,2026-01-01T00:00:00Z,system
+dddddddd-dddd-dddd-dddd-dddddddddddd,Debit Card,Debit Card Payment,true,2026-01-01T00:00:00Z,system,2026-01-01T00:00:00Z,system
+eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee,Net Banking,Online Bank Transfer,true,2026-01-01T00:00:00Z,system,2026-01-01T00:00:00Z,system
